@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "description": "Gradual and processional, written in St Gall or Minden for Minden cathedral, 1024–1027; neumes of the St Gall type without a staff, with significative letters.",
+    "title": "Graduale"
+  },
+  "pages": [
+    {
+      "folio_label": "4r",
+      "image": "4r.jpg",
+      "image_source_url": "https://diglib.hab.de/mss/1008-helmst/max/00011.jpg",
+      "status": "draft"
+    }
+  ],
+  "shelfmark": "Cod. Guelf. 1008 Helmst.",
+  "siglum": "D-W",
+  "slug": "d-w-cod-guelf-1008-helmst",
+  "source_url": "http://diglib.hab.de/mss/1008-helmst/start.htm"
+}
