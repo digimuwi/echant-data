@@ -12,6 +12,12 @@
       "image": "4.jpg",
       "image_source_url": "https://www.e-codices.unifr.ch/loris/csg/csg-0374/csg-0374_004.jp2/full/full/0/default.jpg",
       "status": "draft"
+    },
+    {
+      "folio_label": "5",
+      "image": "5.jpg",
+      "image_source_url": "https://www.e-codices.unifr.ch/loris/csg/csg-0374/csg-0374_005.jp2/full/full/0/default.jpg",
+      "status": "draft"
     }
   ],
   "shelfmark": "Cod. Sang. 374",
