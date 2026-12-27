@@ -10,6 +10,12 @@
       "image": "10v.jpg",
       "image_source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00140776_00024/full/2600,/0/default.jpg",
       "status": "draft"
+    },
+    {
+      "folio_label": "1v",
+      "image": "1v.jpg",
+      "image_source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00140776_00006/full/full/0/default.jpg",
+      "status": "draft"
     }
   ],
   "shelfmark": "Msc. Lit. 6",
