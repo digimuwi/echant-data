@@ -12,6 +12,12 @@
       "image": "36.jpg",
       "image_source_url": "https://www.e-codices.ch/loris/sbe/sbe-0121/sbe-0121_036.jp2/full/full/0/default/jpg",
       "status": "draft"
+    },
+    {
+      "folio_label": "3",
+      "image": "3.jpg",
+      "image_source_url": "https://www.e-codices.unifr.ch/loris/sbe/sbe-0121/sbe-0121_003.jp2/full/full/0/default.jpg",
+      "status": "draft"
     }
   ],
   "shelfmark": "Cod. 121",
