@@ -6,6 +6,12 @@
       "image": "75.jpg",
       "image_source_url": "https://e-codices.unifr.ch/loris/csg/csg-0338/csg-0338_075.jp2/full/full/0/default/jpg",
       "status": "draft"
+    },
+    {
+      "folio_label": "38",
+      "image": "38.jpg",
+      "image_source_url": "https://www.e-codices.unifr.ch/loris/csg/csg-0338/csg-0338_038.jp2/full/full/0/default.jpg",
+      "status": "draft"
     }
   ],
   "shelfmark": "Cod. Sang. 338",
