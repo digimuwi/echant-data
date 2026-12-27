@@ -6,6 +6,12 @@
       "image": "64.jpg",
       "image_source_url": "https://www.e-codices.ch/loris/csg/csg-0340/csg-0340_064.jp2/full/full/0/default/jpg",
       "status": "draft"
+    },
+    {
+      "folio_label": "44",
+      "image": "44.jpg",
+      "image_source_url": "https://www.e-codices.unifr.ch/loris/csg/csg-0340/csg-0340_044.jp2/full/full/0/default.jpg",
+      "status": "draft"
     }
   ],
   "shelfmark": "Cod. Sang. 340",
