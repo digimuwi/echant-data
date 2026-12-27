@@ -1,0 +1,684 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mei meiversion="5.0" xmlns="http://www.music-encoding.org/ns/mei">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Congregate illi sanctos eius</title>
+      </titleStmt>
+      <pubStmt/>
+      <notesStmt>
+        <annot>Gradual verse, second Sunday of Advent, p. 44. Neume division, shapes, directions, episemas, significative letters and facsimile zones: a close reading of p. 44 from the image of e-codices (December 2026) by two independent readers, settled on the page. Doubtful signs: 22 of 67, listed in research/ex-sion/doubtful.tsv.</annot>
+      </notesStmt>
+      <sourceDesc>
+        <source>
+          <bibl>
+            <title>Congregate illi sanctos eius</title>
+            <idno type="siglum">CH-SGs</idno>
+            <idno type="shelfmark">Cod. Sang. 340</idno>
+            <ptr target="https://www.e-codices.ch/metadata/iiif/csg-0340/manifest.json"/>
+            <idno type="cantus-id">g00496a</idno>
+            <note type="genre">Gradual verse</note>
+            <note type="mode">5</note>
+          </bibl>
+        </source>
+      </sourceDesc>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <facsimile>
+      <surface lrx="3328" lry="4992" ulx="0" uly="0" xml:id="surface-1">
+        <graphic height="4992px" target="../pages/44.jpg" width="3328px">
+          <zone lrx="2532" lry="3196" points="2160,3118 2532,3118 2532,3196 2160,3196" ulx="2160" uly="3118" xml:id="zone-line-1"/>
+          <zone lrx="2451" lry="3376" points="903,3294 2451,3294 2451,3376 903,3376" ulx="903" uly="3294" xml:id="zone-line-2"/>
+          <zone lrx="2535" lry="3568" points="909,3476 2535,3476 2535,3568 909,3568" ulx="909" uly="3476" xml:id="zone-line-3"/>
+          <zone lrx="2310" lry="3196" points="2160,3118 2310,3118 2310,3196 2160,3196" ulx="2160" uly="3118" xml:id="zone-syl-2160-3118-2310-3196"/>
+          <zone lrx="2439" lry="3196" points="2319,3118 2439,3118 2439,3196 2319,3196" ulx="2319" uly="3118" xml:id="zone-syl-2319-3118-2439-3196"/>
+          <zone lrx="2532" lry="3196" points="2442,3118 2532,3118 2532,3196 2442,3196" ulx="2442" uly="3118" xml:id="zone-syl-2442-3118-2532-3196"/>
+          <zone lrx="972" lry="3376" points="903,3294 972,3294 972,3376 903,3376" ulx="903" uly="3294" xml:id="zone-syl-903-3294-972-3376"/>
+          <zone lrx="1056" lry="3376" points="1011,3294 1056,3294 1056,3376 1011,3376" ulx="1011" uly="3294" xml:id="zone-syl-1011-3294-1056-3376"/>
+          <zone lrx="1116" lry="3376" points="1071,3294 1116,3294 1116,3376 1071,3376" ulx="1071" uly="3294" xml:id="zone-syl-1071-3294-1116-3376"/>
+          <zone lrx="1342" lry="3376" points="1189,3294 1342,3294 1342,3376 1189,3376" ulx="1189" uly="3294" xml:id="zone-syl-1189-3294-1342-3376"/>
+          <zone lrx="1470" lry="3376" points="1344,3294 1470,3294 1470,3376 1344,3376" ulx="1344" uly="3294" xml:id="zone-syl-1344-3294-1470-3376"/>
+          <zone lrx="1611" lry="3376" points="1577,3294 1611,3294 1611,3376 1577,3376" ulx="1577" uly="3294" xml:id="zone-syl-1577-3294-1611-3376"/>
+          <zone lrx="1728" lry="3376" points="1613,3294 1728,3294 1728,3376 1613,3376" ulx="1613" uly="3294" xml:id="zone-syl-1613-3294-1728-3376"/>
+          <zone lrx="1848" lry="3376" points="1737,3294 1848,3294 1848,3376 1737,3376" ulx="1737" uly="3294" xml:id="zone-syl-1737-3294-1848-3376"/>
+          <zone lrx="1935" lry="3376" points="1872,3294 1935,3294 1935,3376 1872,3376" ulx="1872" uly="3294" xml:id="zone-syl-1872-3294-1935-3376"/>
+          <zone lrx="2019" lry="3376" points="1938,3294 2019,3294 2019,3376 1938,3376" ulx="1938" uly="3294" xml:id="zone-syl-1938-3294-2019-3376"/>
+          <zone lrx="2118" lry="3376" points="2031,3294 2118,3294 2118,3376 2031,3376" ulx="2031" uly="3294" xml:id="zone-syl-2031-3294-2118-3376"/>
+          <zone lrx="2253" lry="3376" points="2163,3294 2253,3294 2253,3376 2163,3376" ulx="2163" uly="3294" xml:id="zone-syl-2163-3294-2253-3376"/>
+          <zone lrx="2451" lry="3376" points="2259,3294 2451,3294 2451,3376 2259,3376" ulx="2259" uly="3294" xml:id="zone-syl-2259-3294-2451-3376"/>
+          <zone lrx="966" lry="3568" points="909,3476 966,3476 966,3568 909,3568" ulx="909" uly="3476" xml:id="zone-syl-909-3476-966-3568"/>
+          <zone lrx="1085" lry="3568" points="968,3476 1085,3476 1085,3568 968,3568" ulx="968" uly="3476" xml:id="zone-syl-968-3476-1085-3568"/>
+          <zone lrx="1231" lry="3568" points="1087,3476 1231,3476 1231,3568 1087,3568" ulx="1087" uly="3476" xml:id="zone-syl-1087-3476-1231-3568"/>
+          <zone lrx="1416" lry="3568" points="1236,3476 1416,3476 1416,3568 1236,3568" ulx="1236" uly="3476" xml:id="zone-syl-1236-3476-1416-3568"/>
+          <zone lrx="1491" lry="3568" points="1458,3476 1491,3476 1491,3568 1458,3568" ulx="1458" uly="3476" xml:id="zone-syl-1458-3476-1491-3568"/>
+          <zone lrx="1800" lry="3568" points="1701,3476 1800,3476 1800,3568 1701,3568" ulx="1701" uly="3476" xml:id="zone-syl-1701-3476-1800-3568"/>
+          <zone lrx="1980" lry="3568" points="1911,3476 1980,3476 1980,3568 1911,3568" ulx="1911" uly="3476" xml:id="zone-syl-1911-3476-1980-3568"/>
+          <zone lrx="2100" lry="3568" points="1989,3476 2100,3476 2100,3568 1989,3568" ulx="1989" uly="3476" xml:id="zone-syl-1989-3476-2100-3568"/>
+          <zone lrx="2238" lry="3568" points="2169,3476 2238,3476 2238,3568 2169,3568" ulx="2169" uly="3476" xml:id="zone-syl-2169-3476-2238-3568"/>
+          <zone lrx="2352" lry="3568" points="2250,3476 2352,3476 2352,3568 2250,3568" ulx="2250" uly="3476" xml:id="zone-syl-2250-3476-2352-3568"/>
+          <zone lrx="2409" lry="3568" points="2358,3476 2409,3476 2409,3568 2358,3568" ulx="2358" uly="3476" xml:id="zone-syl-2358-3476-2409-3568"/>
+          <zone lrx="2481" lry="3568" points="2421,3476 2481,3476 2481,3568 2421,3568" ulx="2421" uly="3476" xml:id="zone-syl-2421-3476-2481-3568"/>
+          <zone lrx="2535" lry="3568" points="2493,3476 2535,3476 2535,3568 2493,3568" ulx="2493" uly="3476" xml:id="zone-syl-2493-3476-2535-3568"/>
+          <zone lrx="2296" lry="3108" points="2276,3095 2296,3095 2296,3108 2276,3108" ulx="2276" uly="3095" xml:id="zone-n-2276-3095-20-13"/>
+          <zone lrx="2449" lry="3102" points="2408,3056 2449,3056 2449,3102 2408,3102" ulx="2408" uly="3056" xml:id="zone-n-2408-3056-41-46"/>
+          <zone lrx="2553" lry="3092" points="2518,3051 2553,3051 2553,3092 2518,3092" ulx="2518" uly="3051" xml:id="zone-n-2518-3051-35-41"/>
+          <zone lrx="2612" lry="3082" points="2555,3045 2612,3045 2612,3082 2555,3082" ulx="2555" uly="3045" xml:id="zone-n-2555-3045-57-37"/>
+          <zone lrx="2677" lry="3079" points="2617,3037 2677,3037 2677,3079 2617,3079" ulx="2617" uly="3037" xml:id="zone-n-2617-3037-60-42"/>
+          <zone lrx="2729" lry="3075" points="2688,3052 2729,3052 2729,3075 2688,3075" ulx="2688" uly="3052" xml:id="zone-n-2688-3052-41-23"/>
+          <zone lrx="2795" lry="3076" points="2735,3024 2795,3024 2795,3076 2735,3076" ulx="2735" uly="3024" xml:id="zone-n-2735-3024-60-52"/>
+          <zone lrx="2828" lry="3098" points="2804,3072 2828,3072 2828,3098 2804,3098" ulx="2804" uly="3072" xml:id="zone-n-2804-3072-24-26"/>
+          <zone lrx="2883" lry="3070" points="2837,3045 2883,3045 2883,3070 2837,3070" ulx="2837" uly="3045" xml:id="zone-n-2837-3045-46-25"/>
+          <zone lrx="2957" lry="3078" points="2889,3019 2957,3019 2957,3078 2889,3078" ulx="2889" uly="3019" xml:id="zone-n-2889-3019-68-59"/>
+          <zone lrx="3013" lry="3068" points="2975,3030 3013,3030 3013,3068 2975,3068" ulx="2975" uly="3030" xml:id="zone-n-2975-3030-38-38"/>
+          <zone lrx="3067" lry="3064" points="3017,3029 3067,3029 3067,3064 3017,3064" ulx="3017" uly="3029" xml:id="zone-n-3017-3029-50-35"/>
+          <zone lrx="3134" lry="3064" points="3076,3002 3134,3002 3134,3064 3076,3064" ulx="3076" uly="3002" xml:id="zone-n-3076-3002-58-62"/>
+          <zone lrx="3189" lry="3049" points="3138,2987 3189,2987 3189,3049 3138,3049" ulx="3138" uly="2987" xml:id="zone-n-3138-2987-51-62"/>
+          <zone lrx="3221" lry="3026" points="3194,2987 3221,2987 3221,3026 3194,3026" ulx="3194" uly="2987" xml:id="zone-n-3194-2987-27-39"/>
+          <zone lrx="3140" lry="3159" points="3084,3104 3140,3104 3140,3159 3084,3159" ulx="3084" uly="3104" xml:id="zone-n-3084-3104-56-55"/>
+          <zone lrx="3192" lry="3140" points="3159,3096 3192,3096 3192,3140 3159,3140" ulx="3159" uly="3096" xml:id="zone-n-3159-3096-33-44"/>
+          <zone lrx="996" lry="3301" points="958,3257 996,3257 996,3301 958,3301" ulx="958" uly="3257" xml:id="zone-n-958-3257-38-44"/>
+          <zone lrx="1083" lry="3288" points="1024,3246 1083,3246 1083,3288 1024,3288" ulx="1024" uly="3246" xml:id="zone-n-1024-3246-59-42"/>
+          <zone lrx="1177" lry="3288" points="1135,3247 1177,3247 1177,3288 1135,3288" ulx="1135" uly="3247" xml:id="zone-n-1135-3247-42-41"/>
+          <zone lrx="1337" lry="3296" points="1260,3219 1337,3219 1337,3296 1260,3296" ulx="1260" uly="3219" xml:id="zone-n-1260-3219-77-77"/>
+          <zone lrx="1371" lry="3256" points="1335,3219 1371,3219 1371,3256 1335,3256" ulx="1335" uly="3219" xml:id="zone-sl-1260-3219-77-77-1"/>
+          <zone lrx="1453" lry="3299" points="1392,3263 1453,3263 1453,3299 1392,3299" ulx="1392" uly="3263" xml:id="zone-n-1392-3263-61-36"/>
+          <zone lrx="1525" lry="3288" points="1472,3235 1525,3235 1525,3288 1472,3288" ulx="1472" uly="3235" xml:id="zone-n-1472-3235-53-53"/>
+          <zone lrx="1592" lry="3281" points="1519,3228 1592,3228 1592,3281 1519,3281" ulx="1519" uly="3228" xml:id="zone-n-1519-3228-73-53"/>
+          <zone lrx="1654" lry="3303" points="1600,3246 1654,3246 1654,3303 1600,3303" ulx="1600" uly="3246" xml:id="zone-n-1600-3246-54-57"/>
+          <zone lrx="1658" lry="3294" points="1642,3271 1658,3271 1658,3294 1642,3294" ulx="1642" uly="3271" xml:id="zone-sl-1600-3246-54-57-1"/>
+          <zone lrx="1719" lry="3287" points="1694,3274 1719,3274 1719,3287 1694,3287" ulx="1694" uly="3274" xml:id="zone-n-1694-3274-25-13"/>
+          <zone lrx="1841" lry="3283" points="1815,3270 1841,3270 1841,3283 1815,3283" ulx="1815" uly="3270" xml:id="zone-n-1815-3270-26-13"/>
+          <zone lrx="1942" lry="3284" points="1909,3261 1942,3261 1942,3284 1909,3284" ulx="1909" uly="3261" xml:id="zone-n-1909-3261-33-23"/>
+          <zone lrx="2080" lry="3282" points="2035,3236 2080,3236 2080,3282 2035,3282" ulx="2035" uly="3236" xml:id="zone-n-2035-3236-45-46"/>
+          <zone lrx="2180" lry="3281" points="2118,3237 2180,3237 2180,3281 2118,3281" ulx="2118" uly="3237" xml:id="zone-n-2118-3237-62-44"/>
+          <zone lrx="2172" lry="3230" points="2145,3205 2172,3205 2172,3230 2145,3230" ulx="2145" uly="3205" xml:id="zone-sl-2118-3237-62-44-1"/>
+          <zone lrx="2283" lry="3273" points="2250,3230 2283,3230 2283,3273 2250,3273" ulx="2250" uly="3230" xml:id="zone-n-2250-3230-33-43"/>
+          <zone lrx="2352" lry="3258" points="2288,3233 2352,3233 2352,3258 2288,3258" ulx="2288" uly="3233" xml:id="zone-n-2288-3233-64-25"/>
+          <zone lrx="2435" lry="3287" points="2407,3268 2435,3268 2435,3287 2407,3287" ulx="2407" uly="3268" xml:id="zone-n-2407-3268-28-19"/>
+          <zone lrx="2476" lry="3280" points="2438,3239 2476,3239 2476,3280 2438,3280" ulx="2438" uly="3239" xml:id="zone-n-2438-3239-38-41"/>
+          <zone lrx="2526" lry="3286" points="2482,3236 2526,3236 2526,3286 2482,3286" ulx="2482" uly="3236" xml:id="zone-n-2482-3236-44-50"/>
+          <zone lrx="2608" lry="3271" points="2540,3233 2608,3233 2608,3271 2540,3271" ulx="2540" uly="3233" xml:id="zone-n-2540-3233-68-38"/>
+          <zone lrx="2686" lry="3260" points="2616,3216 2686,3216 2686,3260 2616,3260" ulx="2616" uly="3216" xml:id="zone-n-2616-3216-70-44"/>
+          <zone lrx="2730" lry="3280" points="2667,3222 2730,3222 2730,3280 2667,3280" ulx="2667" uly="3222" xml:id="zone-n-2667-3222-63-58"/>
+          <zone lrx="2797" lry="3264" points="2755,3222 2797,3222 2797,3264 2755,3264" ulx="2755" uly="3222" xml:id="zone-n-2755-3222-42-42"/>
+          <zone lrx="2863" lry="3260" points="2803,3218 2863,3218 2863,3260 2803,3260" ulx="2803" uly="3218" xml:id="zone-n-2803-3218-60-42"/>
+          <zone lrx="2924" lry="3270" points="2867,3212 2924,3212 2924,3270 2867,3270" ulx="2867" uly="3212" xml:id="zone-n-2867-3212-57-58"/>
+          <zone lrx="2988" lry="3262" points="2943,3216 2988,3216 2988,3262 2943,3262" ulx="2943" uly="3216" xml:id="zone-n-2943-3216-45-46"/>
+          <zone lrx="3067" lry="3260" points="3001,3221 3067,3221 3067,3260 3001,3260" ulx="3001" uly="3221" xml:id="zone-n-3001-3221-66-39"/>
+          <zone lrx="3143" lry="3256" points="3077,3203 3143,3203 3143,3256 3077,3256" ulx="3077" uly="3203" xml:id="zone-n-3077-3203-66-53"/>
+          <zone lrx="3198" lry="3263" points="3116,3191 3198,3191 3198,3263 3116,3263" ulx="3116" uly="3191" xml:id="zone-n-3116-3191-82-72"/>
+          <zone lrx="3235" lry="3226" points="3193,3168 3235,3168 3235,3226 3193,3226" ulx="3193" uly="3168" xml:id="zone-n-3193-3168-42-58"/>
+          <zone lrx="1038" lry="3492" points="959,3418 1038,3418 1038,3492 959,3492" ulx="959" uly="3418" xml:id="zone-n-959-3418-79-74"/>
+          <zone lrx="1122" lry="3479" points="1069,3430 1122,3430 1122,3479 1069,3479" ulx="1069" uly="3430" xml:id="zone-n-1069-3430-53-49"/>
+          <zone lrx="1271" lry="3490" points="1185,3405 1271,3405 1271,3490 1185,3490" ulx="1185" uly="3405" xml:id="zone-n-1185-3405-86-85"/>
+          <zone lrx="1307" lry="3438" points="1273,3402 1307,3402 1307,3438 1273,3438" ulx="1273" uly="3402" xml:id="zone-sl-1185-3405-86-85-1"/>
+          <zone lrx="1404" lry="3466" points="1353,3419 1404,3419 1404,3466 1353,3466" ulx="1353" uly="3419" xml:id="zone-n-1353-3419-51-47"/>
+          <zone lrx="1586" lry="3482" points="1508,3426 1586,3426 1586,3482 1508,3482" ulx="1508" uly="3426" xml:id="zone-n-1508-3426-78-56"/>
+          <zone lrx="1635" lry="3471" points="1597,3430 1635,3430 1635,3471 1597,3471" ulx="1597" uly="3430" xml:id="zone-n-1597-3430-38-41"/>
+          <zone lrx="1665" lry="3468" points="1647,3454 1665,3454 1665,3468 1647,3468" ulx="1647" uly="3454" xml:id="zone-n-1647-3454-18-14"/>
+          <zone lrx="1678" lry="3459" points="1659,3445 1678,3445 1678,3459 1659,3459" ulx="1659" uly="3445" xml:id="zone-n-1659-3445-19-14"/>
+          <zone lrx="1751" lry="3459" points="1685,3422 1751,3422 1751,3459 1685,3459" ulx="1685" uly="3422" xml:id="zone-n-1685-3422-66-37"/>
+          <zone lrx="1802" lry="3429" points="1761,3381 1802,3381 1802,3429 1761,3429" ulx="1761" uly="3381" xml:id="zone-n-1761-3381-41-48"/>
+          <zone lrx="1825" lry="3468" points="1793,3432 1825,3432 1825,3468 1793,3468" ulx="1793" uly="3432" xml:id="zone-n-1793-3432-32-36"/>
+          <zone lrx="1908" lry="3469" points="1837,3409 1908,3409 1908,3469 1837,3469" ulx="1837" uly="3409" xml:id="zone-n-1837-3409-71-60"/>
+          <zone lrx="1983" lry="3450" points="1914,3393 1983,3393 1983,3450 1914,3450" ulx="1914" uly="3393" xml:id="zone-n-1914-3393-69-57"/>
+          <zone lrx="2068" lry="3489" points="1984,3409 2068,3409 2068,3489 1984,3489" ulx="1984" uly="3409" xml:id="zone-n-1984-3409-84-80"/>
+          <zone lrx="2167" lry="3461" points="2120,3416 2167,3416 2167,3461 2120,3461" ulx="2120" uly="3416" xml:id="zone-n-2120-3416-47-45"/>
+          <zone lrx="2306" lry="3472" points="2233,3395 2306,3395 2306,3472 2233,3472" ulx="2233" uly="3395" xml:id="zone-n-2233-3395-73-77"/>
+          <zone lrx="2390" lry="3459" points="2334,3412 2390,3412 2390,3459 2334,3459" ulx="2334" uly="3412" xml:id="zone-n-2334-3412-56-47"/>
+          <zone lrx="2473" lry="3452" points="2416,3414 2473,3414 2473,3452 2416,3452" ulx="2416" uly="3414" xml:id="zone-n-2416-3414-57-38"/>
+          <zone lrx="2461" lry="3402" points="2435,3372 2461,3372 2461,3402 2435,3402" ulx="2435" uly="3372" xml:id="zone-sl-2416-3414-57-38-1"/>
+          <zone lrx="2483" lry="3468" points="2457,3450 2483,3450 2483,3468 2457,3468" ulx="2457" uly="3450" xml:id="zone-n-2457-3450-26-18"/>
+          <zone lrx="2616" lry="3470" points="2531,3399 2616,3399 2616,3470 2531,3470" ulx="2531" uly="3399" xml:id="zone-n-2531-3399-85-71"/>
+          <zone lrx="2672" lry="3433" points="2619,3394 2672,3394 2672,3433 2619,3433" ulx="2619" uly="3394" xml:id="zone-n-2619-3394-53-39"/>
+          <zone lrx="2744" lry="3446" points="2695,3389 2744,3389 2744,3446 2695,3446" ulx="2695" uly="3389" xml:id="zone-n-2695-3389-49-57"/>
+          <zone lrx="2830" lry="3434" points="2765,3385 2830,3385 2830,3434 2765,3434" ulx="2765" uly="3385" xml:id="zone-n-2765-3385-65-49"/>
+          <zone lrx="2912" lry="3414" points="2850,3369 2912,3369 2912,3414 2850,3414" ulx="2850" uly="3369" xml:id="zone-n-2850-3369-62-45"/>
+        </graphic>
+      </surface>
+    </facsimile>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef>
+            <staffGrp>
+              <staffDef lines="0" n="1" notationsubtype="stgall" notationtype="neume"/>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <staff>
+              <layer>
+                <pb facs="#surface-1" n="44"/>
+                <lb facs="#zone-line-1" n="1"/>
+                <syllable facs="#zone-syl-2160-3118-2310-3196" xml:id="syl-2160-3118-2310-3196">
+                  <syl con="d" wordpos="i">Con</syl>
+                  <neume facs="#zone-n-2276-3095-20-13" neumeType="tractulus" xml:id="n-2276-3095-20-13">
+                    <nc tilt="e"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2319-3118-2439-3196" xml:id="syl-2319-3118-2439-3196">
+                  <syl con="d" wordpos="m">gre</syl>
+                  <neume facs="#zone-n-2408-3056-41-46" neumeType="virga" xml:id="n-2408-3056-41-46">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2442-3118-2532-3196" xml:id="syl-2442-3118-2532-3196">
+                  <syl con="d" wordpos="m">ga</syl>
+                  <neume facs="#zone-n-2518-3051-35-41" neumeType="clivis" xml:id="n-2518-3051-35-41">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-2555-3045-57-37" neumeType="pressus maior" xml:id="n-2555-3045-57-37">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                    <nc intm="s" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2617-3037-60-42" neumeType="pressus maior" xml:id="n-2617-3037-60-42">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                    <nc intm="s" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2688-3052-41-23" neumeType="bistropha" xml:id="n-2688-3052-41-23">
+                    <nc>
+                      <strophicus/>
+                    </nc>
+                    <nc con="g" intm="s">
+                      <strophicus/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2735-3024-60-52" neumeType="climacus" xml:id="n-2735-3024-60-52">
+                    <nc tilt="ne"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-2804-3072-24-26" neumeType="stropha" xml:id="n-2804-3072-24-26">
+                    <nc>
+                      <strophicus/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2837-3045-46-25" neumeType="bistropha" xml:id="n-2837-3045-46-25">
+                    <nc>
+                      <strophicus/>
+                    </nc>
+                    <nc con="g" intm="s">
+                      <strophicus/>
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2889-3019-68-59" neumeType="climacus" xml:id="n-2889-3019-68-59">
+                    <nc tilt="ne"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d" tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2975-3030-38-38" neumeType="clivis" xml:id="n-2975-3030-38-38">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-3017-3029-50-35" neumeType="trigon" xml:id="n-3017-3029-50-35">
+                    <nc/>
+                    <nc con="g" intm="s"/>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-3076-3002-58-62" neumeType="climacus" xml:id="n-3076-3002-58-62">
+                    <nc tilt="ne"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-3138-2987-51-62" neumeType="climacus" xml:id="n-3138-2987-51-62">
+                    <nc tilt="ne"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-3194-2987-27-39" neumeType="virga" xml:id="n-3194-2987-27-39">
+                    <nc tilt="ne"/>
+                  </neume>
+                  <neume facs="#zone-n-3084-3104-56-55" neumeType="trigon" xml:id="n-3084-3104-56-55">
+                    <nc/>
+                    <nc con="g" intm="s"/>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-3159-3096-33-44" neumeType="virga" xml:id="n-3159-3096-33-44">
+                    <nc tilt="ne"/>
+                  </neume>
+                </syllable>
+                <lb facs="#zone-line-2" n="2"/>
+                <syllable facs="#zone-syl-903-3294-972-3376" xml:id="syl-903-3294-972-3376">
+                  <syl con="s" wordpos="s">te</syl>
+                  <neume facs="#zone-n-958-3257-38-44" neumeType="virga" xml:id="n-958-3257-38-44">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1011-3294-1056-3376" xml:id="syl-1011-3294-1056-3376">
+                  <syl con="d" wordpos="i">il</syl>
+                  <neume facs="#zone-n-1024-3246-59-42" neumeType="pes quadratus" xml:id="n-1024-3246-59-42">
+                    <nc angled="true"/>
+                    <nc intm="u" tilt="ne"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1071-3294-1116-3376" xml:id="syl-1071-3294-1116-3376">
+                  <syl con="s" wordpos="t">li</syl>
+                  <neume facs="#zone-n-1135-3247-42-41" neumeType="clivis" xml:id="n-1135-3247-42-41">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1189-3294-1342-3376" xml:id="syl-1189-3294-1342-3376">
+                  <syl con="d" wordpos="i">sanc</syl>
+                  <neume facs="#zone-n-1260-3219-77-77" neumeType="salicus" xml:id="n-1260-3219-77-77">
+                    <nc/>
+                    <nc con="g" intm="u" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="u" tilt="ne">
+                      <liquescent curve="c"/>
+                    </nc>
+                    <signifLet facs="#zone-sl-1260-3219-77-77-1" place="above" xml:id="sl-1260-3219-77-77-1">s</signifLet>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1344-3294-1470-3376" xml:id="syl-1344-3294-1470-3376">
+                  <syl con="s" wordpos="t">tos</syl>
+                  <neume facs="#zone-n-1392-3263-61-36" neumeType="torculus" xml:id="n-1392-3263-61-36">
+                    <nc angled="true"/>
+                    <nc intm="u" tilt="ne"/>
+                    <nc intm="d" rellen="s" tilt="se"/>
+                  </neume>
+                  <neume facs="#zone-n-1472-3235-53-53" neumeType="clivis" xml:id="n-1472-3235-53-53">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-1519-3228-73-53" neumeType="pes quadratus subbipunctis" xml:id="n-1519-3228-73-53">
+                    <nc angled="true"/>
+                    <nc intm="u" tilt="ne"/>
+                    <nc con="g" intm="d" tilt="e"/>
+                    <nc con="g" intm="d" tilt="e"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1577-3294-1611-3376" xml:id="syl-1577-3294-1611-3376">
+                  <syl con="d" wordpos="i">e</syl>
+                  <neume facs="#zone-n-1600-3246-54-57" neumeType="torculus" xml:id="n-1600-3246-54-57">
+                    <nc curve="a" rellen="s" tilt="se"/>
+                    <nc curve="c" intm="u" tilt="ne"/>
+                    <nc intm="d" tilt="s">
+                      <liquescent curve="c"/>
+                    </nc>
+                    <signifLet facs="#zone-sl-1600-3246-54-57-1" place="right" xml:id="sl-1600-3246-54-57-1">i</signifLet>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1613-3294-1728-3376" xml:id="syl-1613-3294-1728-3376">
+                  <syl con="s" wordpos="t">ius</syl>
+                  <neume facs="#zone-n-1694-3274-25-13" neumeType="tractulus" xml:id="n-1694-3274-25-13">
+                    <nc tilt="e"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1737-3294-1848-3376" xml:id="syl-1737-3294-1848-3376">
+                  <syl con="s" wordpos="s">qui</syl>
+                  <neume facs="#zone-n-1815-3270-26-13" neumeType="tractulus" xml:id="n-1815-3270-26-13">
+                    <nc tilt="e"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1872-3294-1935-3376" xml:id="syl-1872-3294-1935-3376">
+                  <syl con="d" wordpos="i">or</syl>
+                  <neume facs="#zone-n-1909-3261-33-23" neumeType="pes" xml:id="n-1909-3261-33-23">
+                    <nc curve="a" rellen="s" tilt="se"/>
+                    <nc intm="u" tilt="ne">
+                      <liquescent curve="c"/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1938-3294-2019-3376" xml:id="syl-1938-3294-2019-3376">
+                  <syl con="d" wordpos="m">di</syl>
+                  <neume facs="#zone-n-2035-3236-45-46" neumeType="virga" xml:id="n-2035-3236-45-46">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2031-3294-2118-3376" xml:id="syl-2031-3294-2118-3376">
+                  <syl con="d" wordpos="m">na</syl>
+                  <neume facs="#zone-n-2118-3237-62-44" neumeType="porrectus flexus" xml:id="n-2118-3237-62-44">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <nc curve="c" intm="u" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <signifLet facs="#zone-sl-2118-3237-62-44-1" place="above" xml:id="sl-2118-3237-62-44-1">c</signifLet>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2163-3294-2253-3376" xml:id="syl-2163-3294-2253-3376">
+                  <syl con="d" wordpos="m">ve</syl>
+                  <neume facs="#zone-n-2250-3230-33-43" neumeType="virga" xml:id="n-2250-3230-33-43">
+                    <nc tilt="ne"/>
+                  </neume>
+                  <neume facs="#zone-n-2288-3233-64-25" neumeType="tristropha" xml:id="n-2288-3233-64-25">
+                    <nc>
+                      <strophicus/>
+                    </nc>
+                    <nc con="g" intm="s">
+                      <strophicus/>
+                    </nc>
+                    <nc con="g" intm="s">
+                      <strophicus/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2259-3294-2451-3376" xml:id="syl-2259-3294-2451-3376">
+                  <syl con="s" wordpos="t">runt</syl>
+                  <neume facs="#zone-n-2407-3268-28-19" neumeType="tractulus" xml:id="n-2407-3268-28-19">
+                    <nc tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2438-3239-38-41" neumeType="clivis" xml:id="n-2438-3239-38-41">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-2482-3236-44-50" neumeType="trigon" xml:id="n-2482-3236-44-50">
+                    <nc/>
+                    <nc con="g" intm="s"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d" tilt="e"/>
+                  </neume>
+                  <neume facs="#zone-n-2540-3233-68-38" neumeType="torculus" xml:id="n-2540-3233-68-38">
+                    <nc angled="true"/>
+                    <nc intm="u" tilt="ne"/>
+                    <nc intm="d" rellen="s" tilt="se"/>
+                  </neume>
+                  <neume facs="#zone-n-2616-3216-70-44" neumeType="clivis" xml:id="n-2616-3216-70-44">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-2667-3222-63-58" neumeType="trigon" xml:id="n-2667-3222-63-58">
+                    <nc/>
+                    <nc con="g" intm="s"/>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-2755-3222-42-42" neumeType="virga" xml:id="n-2755-3222-42-42">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2803-3218-60-42" neumeType="porrectus" xml:id="n-2803-3218-60-42">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <nc intm="u" tilt="ne"/>
+                  </neume>
+                  <neume facs="#zone-n-2867-3212-57-58" neumeType="climacus" xml:id="n-2867-3212-57-58">
+                    <nc tilt="ne"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-2943-3216-45-46" neumeType="clivis" xml:id="n-2943-3216-45-46">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-3001-3221-66-39" neumeType="torculus" xml:id="n-3001-3221-66-39">
+                    <nc curve="a" rellen="s" tilt="se"/>
+                    <nc curve="c" intm="u" tilt="ne"/>
+                    <nc intm="d" tilt="s">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-3077-3203-66-53" neumeType="clivis" xml:id="n-3077-3203-66-53">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-3116-3191-82-72" neumeType="scandicus" xml:id="n-3116-3191-82-72">
+                    <nc tilt="e"/>
+                    <nc con="g" intm="u" tilt="e"/>
+                    <nc con="g" intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-3193-3168-42-58" neumeType="clivis" xml:id="n-3193-3168-42-58">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                </syllable>
+                <lb facs="#zone-line-3" n="3"/>
+                <syllable facs="#zone-syl-909-3476-966-3568" xml:id="syl-909-3476-966-3568">
+                  <syl con="d" wordpos="i">te</syl>
+                  <neume facs="#zone-n-959-3418-79-74" neumeType="salicus" xml:id="n-959-3418-79-74">
+                    <nc/>
+                    <nc con="g" intm="u" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-968-3476-1085-3568" xml:id="syl-968-3476-1085-3568">
+                  <syl con="d" wordpos="m">sta</syl>
+                  <neume facs="#zone-n-1069-3430-53-49" neumeType="clivis" xml:id="n-1069-3430-53-49">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1087-3476-1231-3568" xml:id="syl-1087-3476-1231-3568">
+                  <syl con="d" wordpos="m">men</syl>
+                  <neume facs="#zone-n-1185-3405-86-85" neumeType="salicus" xml:id="n-1185-3405-86-85">
+                    <nc/>
+                    <nc con="g" intm="u" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="u" tilt="ne">
+                      <liquescent curve="c"/>
+                    </nc>
+                    <signifLet facs="#zone-sl-1185-3405-86-85-1" place="above" xml:id="sl-1185-3405-86-85-1">s</signifLet>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1236-3476-1416-3568" xml:id="syl-1236-3476-1416-3568">
+                  <syl con="s" wordpos="t">tum</syl>
+                  <neume facs="#zone-n-1353-3419-51-47" neumeType="clivis" xml:id="n-1353-3419-51-47">
+                    <nc curve="c" tilt="ne">
+                      <episema place="above"/>
+                    </nc>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1458-3476-1491-3568" xml:id="syl-1458-3476-1491-3568">
+                  <syl con="d" wordpos="i">e</syl>
+                  <neume facs="#zone-n-1508-3426-78-56" neumeType="porrectus subbipunctis" xml:id="n-1508-3426-78-56">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <nc intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d" tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-1597-3430-38-41" neumeType="clivis" xml:id="n-1597-3430-38-41">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-1647-3454-18-14" neumeType="tractulus" xml:id="n-1647-3454-18-14">
+                    <nc tilt="e"/>
+                  </neume>
+                  <neume facs="#zone-n-1659-3445-19-14" neumeType="tractulus" xml:id="n-1659-3445-19-14">
+                    <nc tilt="e"/>
+                  </neume>
+                  <neume facs="#zone-n-1685-3422-66-37" neumeType="quilisma" xml:id="n-1685-3422-66-37">
+                    <nc tilt="e">
+                      <quilisma waves="3"/>
+                    </nc>
+                    <nc intm="u" tilt="ne"/>
+                  </neume>
+                  <neume facs="#zone-n-1761-3381-41-48" neumeType="cephalicus" xml:id="n-1761-3381-41-48">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s">
+                      <liquescent curve="c"/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1701-3476-1800-3568" xml:id="syl-1701-3476-1800-3568">
+                  <syl con="s" wordpos="t">ius</syl>
+                  <neume facs="#zone-n-1793-3432-32-36" neumeType="clivis" xml:id="n-1793-3432-32-36">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-1837-3409-71-60" neumeType="pes subbipunctis" xml:id="n-1837-3409-71-60">
+                    <nc curve="a" rellen="s" tilt="se"/>
+                    <nc intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d" tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-1914-3393-69-57" neumeType="pes subbipunctis" xml:id="n-1914-3393-69-57">
+                    <nc curve="a" rellen="s" tilt="se"/>
+                    <nc intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d" tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1911-3476-1980-3568" xml:id="syl-1911-3476-1980-3568">
+                  <syl con="d" wordpos="i">su</syl>
+                  <neume facs="#zone-n-1984-3409-84-80" neumeType="salicus" xml:id="n-1984-3409-84-80">
+                    <nc/>
+                    <nc con="g" intm="u" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-1989-3476-2100-3568" xml:id="syl-1989-3476-2100-3568">
+                  <syl con="s" wordpos="t">per</syl>
+                  <neume facs="#zone-n-2120-3416-47-45" neumeType="virga" xml:id="n-2120-3416-47-45">
+                    <nc tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2169-3476-2238-3568" xml:id="syl-2169-3476-2238-3568">
+                  <syl con="d" wordpos="i">sa</syl>
+                  <neume facs="#zone-n-2233-3395-73-77" neumeType="salicus" xml:id="n-2233-3395-73-77">
+                    <nc/>
+                    <nc con="g" intm="u" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2250-3476-2352-3568" xml:id="syl-2250-3476-2352-3568">
+                  <syl con="d" wordpos="m">cri</syl>
+                  <neume facs="#zone-n-2334-3412-56-47" neumeType="pes quadratus" xml:id="n-2334-3412-56-47">
+                    <nc angled="true"/>
+                    <nc intm="u" tilt="ne"/>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2358-3476-2409-3568" xml:id="syl-2358-3476-2409-3568">
+                  <syl con="d" wordpos="m">fi</syl>
+                  <neume facs="#zone-n-2416-3414-57-38" neumeType="porrectus flexus" xml:id="n-2416-3414-57-38">
+                    <nc curve="c" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <nc curve="c" intm="u" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                    <signifLet facs="#zone-sl-2416-3414-57-38-1" place="above" xml:id="sl-2416-3414-57-38-1">l</signifLet>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2421-3476-2481-3568" xml:id="syl-2421-3476-2481-3568">
+                  <syl con="d" wordpos="m">ci</syl>
+                  <neume facs="#zone-n-2457-3450-26-18" neumeType="tractulus" xml:id="n-2457-3450-26-18">
+                    <nc tilt="e">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+                <syllable facs="#zone-syl-2493-3476-2535-3568" xml:id="syl-2493-3476-2535-3568">
+                  <syl con="s" wordpos="t">a</syl>
+                  <neume facs="#zone-n-2531-3399-85-71" neumeType="scandicus flexus" xml:id="n-2531-3399-85-71">
+                    <nc/>
+                    <nc con="g" intm="u"/>
+                    <nc con="g" curve="c" intm="u" tilt="ne"/>
+                    <nc intm="d" tilt="s"/>
+                  </neume>
+                  <neume facs="#zone-n-2619-3394-53-39" neumeType="pes quassus" xml:id="n-2619-3394-53-39">
+                    <nc s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2695-3389-49-57" neumeType="trigon" xml:id="n-2695-3389-49-57">
+                    <nc/>
+                    <nc con="g" intm="s"/>
+                    <nc con="g" intm="d"/>
+                    <nc con="g" intm="d"/>
+                  </neume>
+                  <neume facs="#zone-n-2765-3385-65-49" neumeType="pes quassus" xml:id="n-2765-3385-65-49">
+                    <nc s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc intm="u" tilt="ne">
+                      <episema/>
+                    </nc>
+                  </neume>
+                  <neume facs="#zone-n-2850-3369-62-45" neumeType="pressus maior" xml:id="n-2850-3369-62-45">
+                    <nc tilt="ne"/>
+                    <nc intm="s" s-shape="w" tilt="e">
+                      <oriscus/>
+                    </nc>
+                    <nc con="g" intm="d">
+                      <episema/>
+                    </nc>
+                  </neume>
+                </syllable>
+              </layer>
+            </staff>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>
