@@ -16,6 +16,12 @@
       "image": "62.jpg",
       "image_source_url": "https://gregobase.selapa.net/sources/1/637.png",
       "status": "draft"
+    },
+    {
+      "folio_label": "4",
+      "image": "4.jpg",
+      "image_source_url": "https://gregobase.selapa.net/sources/1/19.png",
+      "status": "draft"
     }
   ],
   "shelfmark": "1908 (Editio Vaticana)",
